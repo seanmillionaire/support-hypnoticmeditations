@@ -981,6 +981,17 @@ button { font-family: inherit; border: none; background: none; cursor: pointer; 
 }
 
 </style>
+<style>
+.hm-help-route{margin:20px 0 22px;padding:clamp(16px,4vw,24px);border:1px solid #cbdcda;border-radius:20px;background:#f4f9f8;color:#183438;max-width:680px}
+.hm-help-route>figcaption{margin:0 0 12px;font-weight:800;font-size:clamp(20px,5vw,25px);line-height:1.18;color:#15363a}
+.hm-help-route>ol{padding:0;margin:0;list-style:none;display:grid;gap:8px}
+.hm-help-route>ol>li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;align-items:center;padding:10px 11px;margin:0;min-width:0;border:1px solid #dae7e5;border-radius:14px;background:#fff;line-height:1.4}
+.hm-help-route__art{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#d9efea;color:#195751}
+.hm-help-route__art svg{display:block;width:25px;height:25px}
+.hm-help-route>ol>li strong{display:block;color:#15363a;font-size:18px;line-height:1.2}
+.hm-help-route>ol>li small{display:block;margin-top:4px;color:#34595b;font-size:16px;line-height:1.35;overflow-wrap:anywhere}
+@media print{.hm-help-route{break-inside:avoid}}
+</style>
 </head>
 <body>
 <nav class="hm-nav" id="hm-nav">
@@ -1361,7 +1372,15 @@ button { font-family: inherit; border: none; background: none; cursor: pointer; 
       <div class="content-section" style="animation-delay:0s">
   <span class="section-badge badge-steps"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="21" y1="6" y2="6"/><line x1="10" x2="21" y1="12" y2="12"/><line x1="10" x2="21" y1="18" y2="18"/><path d="M4 6h1v4"/><path d="M4 10h2"/><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg></span> Action Steps</span>
   <h3>Quick fixes</h3>
-  <div class="step-item"><div class="step-num">1</div><p class="step-text">Download the file first, then play from your device (don't stream from the email link)</p></div><div class="step-item"><div class="step-num">2</div><p class="step-text">Use Chrome or Safari (updated to latest version)</p></div><div class="step-item"><div class="step-num">3</div><p class="step-text">On iPhone: Save to Files app, then play from there</p></div><div class="step-item"><div class="step-num">4</div><p class="step-text">On Android: Open with your default music player app</p></div><div class="step-item"><div class="step-num">5</div><p class="step-text">If the file seems corrupted, re-download from your original link</p></div>
+  <figure class="hm-help-route">
+    <figcaption>From Email Link to Playing Audio</figcaption>
+    <ol>
+      <li><span class="hm-help-route__art" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="3" width="16" height="26" rx="4"/><path d="M14 8h4m-3 16h2"/></svg></span><span><strong>Open the download link</strong><small>Start with the link in your original receipt.</small></span></li>
+      <li><span class="hm-help-route__art" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V7a3 3 0 0 1 3-3h6l3 4h11a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V9Zm0 3h26"/></svg></span><span><strong>Save a copy on your device</strong><small>On iPhone, look in Files. On Android, look in Downloads.</small></span></li>
+      <li><span class="hm-help-route__art" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="13"/><path d="m13 10 9 6-9 6z"/></svg></span><span><strong>Play the saved file</strong><small>Open it from the folder instead of playing it from your email.</small></span></li>
+    </ol>
+  </figure>
+  <div class="step-item"><div class="step-num">1</div><p class="step-text">Save the file first. Open the saved copy on your device.</p></div><div class="step-item"><div class="step-num">2</div><p class="step-text">Use Chrome or Safari (updated to latest version)</p></div><div class="step-item"><div class="step-num">3</div><p class="step-text">On iPhone, choose Save to Files. Open Files and tap the saved audio.</p></div><div class="step-item"><div class="step-num">4</div><p class="step-text">On Android, find the file in Downloads and open it with your music player.</p></div><div class="step-item"><div class="step-num">5</div><p class="step-text">If the file won’t open, save a fresh copy from your original link.</p></div>
 </div>
 <div class="content-section" style="animation-delay:0.1s">
   <span class="section-badge badge-text"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></span> Understanding</span>

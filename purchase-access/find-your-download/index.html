@@ -981,6 +981,17 @@ button { font-family: inherit; border: none; background: none; cursor: pointer; 
 }
 
 </style>
+<style>
+.hm-help-route{margin:20px 0 22px;padding:clamp(16px,4vw,24px);border:1px solid #cbdcda;border-radius:20px;background:#f4f9f8;color:#183438;max-width:680px}
+.hm-help-route>figcaption{margin:0 0 12px;font-weight:800;font-size:clamp(20px,5vw,25px);line-height:1.18;color:#15363a}
+.hm-help-route>ol{padding:0;margin:0;list-style:none;display:grid;gap:8px}
+.hm-help-route>ol>li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;align-items:center;padding:10px 11px;margin:0;min-width:0;border:1px solid #dae7e5;border-radius:14px;background:#fff;line-height:1.4}
+.hm-help-route__art{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#d9efea;color:#195751}
+.hm-help-route__art svg{display:block;width:25px;height:25px}
+.hm-help-route>ol>li strong{display:block;color:#15363a;font-size:18px;line-height:1.2}
+.hm-help-route>ol>li small{display:block;margin-top:4px;color:#34595b;font-size:16px;line-height:1.35;overflow-wrap:anywhere}
+@media print{.hm-help-route{break-inside:avoid}}
+</style>
 </head>
 <body>
 <nav class="hm-nav" id="hm-nav">
@@ -1372,7 +1383,15 @@ button { font-family: inherit; border: none; background: none; cursor: pointer; 
       <div class="content-section" style="animation-delay:0s">
   <span class="section-badge badge-steps"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="10" x2="21" y1="6" y2="6"/><line x1="10" x2="21" y1="12" y2="12"/><line x1="10" x2="21" y1="18" y2="18"/><path d="M4 6h1v4"/><path d="M4 10h2"/><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg></span> Action Steps</span>
   <h3>Quick fix</h3>
-  <div class="step-item"><div class="step-num">1</div><p class="step-text">Check the email you used at checkout (search inbox for &quot;Hypnotic Meditations&quot;)</p></div><div class="step-item"><div class="step-num">2</div><p class="step-text">Check Promotions, Updates, and Spam folders</p></div><div class="step-item"><div class="step-num">3</div><p class="step-text">If it's been more than 10 minutes, email support@hypnoticmeditations.ai with your order email</p></div><div class="step-item"><div class="step-num">4</div><p class="step-text">We'll resend your download link within hours</p></div>
+  <figure class="hm-help-route">
+    <figcaption>Find Your File in Three Steps</figcaption>
+    <ol>
+      <li><span class="hm-help-route__art" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="26" height="22" rx="5"/><path d="m4 8 12 10L28 8"/></svg></span><span><strong>Find the receipt</strong><small>Use the email address you paid with. Search Promotions and Spam, too.</small></span></li>
+      <li><span class="hm-help-route__art" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h16v26l-4-3-4 3-4-3-4 3zM12 10h8m-8 5h8m-8 5h5"/></svg></span><span><strong>Read the store name</strong><small>Open the Gumroad or Hypnotic Meditations path listed above.</small></span></li>
+      <li><span class="hm-help-route__art" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4v16m-6-6 6 6 6-6M5 22v4a3 3 0 0 0 3 3h16a3 3 0 0 0 3-3v-4"/></svg></span><span><strong>Save the file</strong><small>Use the link in your receipt or account. There’s no need to pay again.</small></span></li>
+    </ol>
+  </figure>
+  <div class="step-item"><div class="step-num">1</div><p class="step-text">Search for “Hypnotic Meditations” in the inbox you used to pay.</p></div><div class="step-item"><div class="step-num">2</div><p class="step-text">Check Promotions, Updates, and Spam folders</p></div><div class="step-item"><div class="step-num">3</div><p class="step-text">If it’s been more than 10 minutes, email support@hypnoticmeditations.ai. Include your purchase email and order number.</p></div><div class="step-item"><div class="step-num">4</div><p class="step-text">We'll resend your download link within hours</p></div>
 </div>
 <div class="content-section" style="animation-delay:0.1s">
   <span class="section-badge badge-text"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></span> Understanding</span>
